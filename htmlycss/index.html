@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice de Temas - HTML y CSS</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+            padding: 20px;
+        }
+        
+        header {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        h1 {
+            color: var(--primary);
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: #64748b;
+            font-size: 1.2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 2rem;
+        }
+        
+        .sidebar {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            height: fit-content;
+            position: sticky;
+            top: 20px;
+        }
+        
+        .sidebar h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .nav-list {
+            list-style: none;
+        }
+        
+        .nav-list li {
+            margin: 8px 0;
+        }
+        
+        .nav-list a {
+            color: #475569;
+            text-decoration: none;
+            display: block;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        
+        .nav-list a:hover {
+            background: #eff6ff;
+            color: var(--primary);
+            transform: translateX(8px);
+        }
+        
+        main {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+        }
+        
+        section {
+            margin-bottom: 3rem;
+        }
+        
+        h2 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #bfdbfe;
+        }
+        
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+        
+        .topic-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1.25rem;
+            transition: all 0.3s;
+        }
+        
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            border-color: var(--primary);
+        }
+        
+        .topic-card h3 {
+            color: #1e40af;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #bfdbfe;
+            color: #1e40af;
+            font-size: 0.8rem;
+            padding: 2px 10px;
+            border-radius: 9999px;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📚 HTML &amp; CSS</h1>
+        <p class="subtitle">Índice Completo de Temas</p>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Contenido</h2>
+            <ul class="nav-list">
+                <li><a href="#html">→ HTML</a></li>
+                <li><a href="#estructura">• Estructura Básica</a></li>
+                <li><a href="#contenido">• Contenido</a></li>
+                <li><a href="#semantica">• Elementos Semánticos</a></li>
+                <li><a href="#formularios">• Formularios</a></li>
+                
+                <li><a href="#css" style="margin-top:15px">→ CSS</a></li>
+                <li><a href="#selectores">• Selectores</a></li>
+                <li><a href="#boxmodel">• Box Model</a></li>
+                <li><a href="#layout">• Layout (Flex &amp; Grid)</a></li>
+                <li><a href="#responsive">• Diseño Responsivo</a></li>
+                <li><a href="#animaciones">• Animaciones y Transiciones</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <section id="html">
+                <h2>🌐 HTML - HyperText Markup Language</h2>
+                
+                <div class="topic-grid">
+                    <div class="topic-card">
+                        <h3>1. Estructura Básica</h3>
+                        <p>DOCTYPE, html, head, body, meta tags, título, enlaces a CSS.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>2. Texto y Contenido</h3>
+                        <p>Headings (h1-h6), párrafos, texto formateado (strong, em, mark, etc.).</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>3. Listas</h3>
+                        <p>Listas ordenadas, no ordenadas, de definición y anidadas.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>4. Enlaces e Imágenes</h3>
+                        <p>Hipervínculos, imágenes, atributos alt, rutas relativas y absolutas.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>5. Tablas</h3>
+                        <p>table, thead, tbody, tr, th, td, colspan, rowspan.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contenido">
+                <h2>📝 Contenido HTML</h2>
+                <div class="topic-grid">
+                    <div class="topic-card">
+                        <h3>6. Elementos Semánticos <span class="badge">HTML5</span></h3>
+                        <p>header, nav, main, article, section, aside, footer, figure, figcaption.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>7. Multimedia</h3>
+                        <p>audio, video, iframe, embed, picture y source.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>8. Formularios</h3>
+                        <p>input types (text, email, password, date, color, range, etc.), labels, buttons, select, textarea, datalist.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>9. Atributos Globales</h3>
+                        <p>id, class, style, title, data-*, aria-*, etc.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="css">
+                <h2>🎨 CSS - Cascading Style Sheets</h2>
+                
+                <div class="topic-grid">
+                    <div class="topic-card">
+                        <h3>1. Introducción y Sintaxis</h3>
+                        <p>Reglas CSS, inline, internal, external, cascada y especificidad.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>2. Selectores CSS</h3>
+                        <p>Elemento, clase, ID, atributo, pseudo-clases (:hover, :nth-child), pseudo-elementos.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>3. Box Model</h3>
+                        <p>content, padding, border, margin, box-sizing: border-box.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>4. Colores y Fondos</h3>
+                        <p>rgb, rgba, hsl, linear-gradient, background-image, etc.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="layout">
+                <h2>📐 Layout y Posicionamiento</h2>
+                <div class="topic-grid">
+                    <div class="topic-card">
+                        <h3>5. Display y Posición</h3>
+                        <p>display: block, inline, inline-block, none, position: relative, absolute, fixed, sticky.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>6. Flexbox</h3>
+                        <p>display: flex, justify-content, align-items, flex-direction, flex-wrap, gap.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>7. CSS Grid</h3>
+                        <p>display: grid, grid-template-columns, grid-template-rows, gap, justify-items, align-items.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>8. Responsive Design</h3>
+                        <p>Media Queries, mobile-first, viewport, unidades relativas (%, rem, em, vh, vw).</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="animaciones">
+                <h2>✨ Efectos Avanzados</h2>
+                <div class="topic-grid">
+                    <div class="topic-card">
+                        <h3>9. Transiciones</h3>
+                        <p>transition, timing functions.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>10. Animaciones</h3>
+                        <p>@keyframes, animation properties.</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>11. Variables CSS</h3>
+                        <p>Custom Properties (--var), calc(), clamp().</p>
+                    </div>
+                    <div class="topic-card">
+                        <h3>12. Best Practices</h3>
+                        <p>BEM, OOCSS, organización de código, reset/normalize, accesibilidad.</p>
+                    </div>
+                </div>
+            </section>
+
+            <hr style="margin: 3rem 0; border: none; border-top: 2px dashed #e2e8f0;">
+            
+            <p style="text-align: center; font-size: 1.1rem;">
+                <strong>¿Quieres practicar?</strong> Cada tema tiene ejemplos y ejercicios recomendados.
+            </p>
+        </main>
+    </div>
+
+    <footer>
+        <p>Índice de Temas HTML y CSS • Creado como referencia rápida</p>
+        <p>Guarda esta página y ábrela en tu navegador para usarla offline</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito de Compras</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .producto { margin-bottom: 10px; }
+    .carrito-item { margin-top: 5px; }
+  </style>
+</head>
+<body>
+
+  <h1>Tienda Online</h1>
+
+  <!-- Productos -->
+  <div class="producto">
+    <span>Producto A - $10</span>
+    <button onclick="agregarAlCarrito('Producto A', 10)">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <span>Producto B - $15</span>
+    <button onclick="agregarAlCarrito('Producto B', 15)">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <span>Producto C - $20</span>
+    <button onclick="agregarAlCarrito('Producto C', 20)">Agregar al carrito</button>
+  </div>
+
+  <hr>
+
+  <h2>Carrito de Compras</h2>
+  <div id="carrito"></div>
+
+  <script src="carrito.js"></script>
+</body>
+</html>
